@@ -10,4 +10,4 @@ Computer Engineering senior focused on **Applied AI, Computer Vision, and NLP**.
 **Tech Stack**
 `Python` · `PyTorch` · `LangChain` · `FAISS` · `OpenCV` · `YOLO` · `FastAPI` · `Streamlit` · `PostgreSQL` · `SQLite` · `Kotlin` · `Git` · `Linux`
 
-**Links:** [LinkedIn](https://www.linkedin.com/in/aysebeyzakulac/) · [Hugging Face](LINK) · [Email](mailto:aysebeyzakulac@gmail.com)
+**Links:** [LinkedIn](https://www.linkedin.com/in/aysebeyzakulac/)  · [Email](mailto:aysebeyzakulac@gmail.com)
